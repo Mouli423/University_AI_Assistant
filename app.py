@@ -27,7 +27,7 @@ embeddings=HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
 groq_model=ChatGroq(api_key=api_key,model=model)
 
 def  load_and_store():
-    loader=PyPDFLoader('SHU Knowledge base.pdf')
+    loader=PyPDFLoader('SHU knowledge base.pdf')
     docs=loader.load()
     text_splitter=RecursiveCharacterTextSplitter(chunk_size=2000, chunk_overlap=500)
     documents=text_splitter.split_documents(docs)
